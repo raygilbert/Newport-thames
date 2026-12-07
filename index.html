@@ -50,6 +50,14 @@
     .approach{margin-top:70px;padding-top:28px;border-top:1px solid rgba(185,221,244,.35)}
     .approach h2{margin-bottom:20px;font-size:clamp(1.75rem,3.5vw,2.55rem)}
     .approach p{max-width:760px}
+    .project-list{row-gap:46px}
+    .service h3 a{color:inherit;text-decoration:none}
+    .service h3 a:hover,.service h3 a:focus-visible{color:var(--white)}
+    .project-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
+    .project-links a{padding-bottom:4px;color:var(--baby);text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;border-bottom:1px solid var(--azure)}
+    .project-links a:hover,.project-links a:focus-visible{color:var(--white)}
+    .service .credit{margin-top:12px;color:#a8c8da;font-size:.88rem;line-height:1.6}
+    .service .credit a{color:var(--baby);text-underline-offset:3px}
     .site-footer{padding:26px 24px 32px;border-top:1px solid rgba(185,221,244,.2);text-align:center;color:#a8c8da;font-size:.72rem;letter-spacing:.09em}
     .site-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin-top:13px}
     .site-footer a{color:var(--baby);text-decoration:underline;text-underline-offset:3px}
@@ -96,10 +104,52 @@
         </div>
       </div>
     </section>
+    <section class="services" id="software" aria-labelledby="software-title">
+      <div class="services-inner">
+        <p class="eyebrow">Software</p>
+        <h2 id="software-title">What I Build</h2>
+        <p class="services-intro">I also build and publish software of my own. Hands-on building keeps my advice about tools, architecture, and AI grounded in what works today. Each project below is free to use, and most publish their source code on GitHub.</p>
+        <div class="service-list project-list">
+          <article class="service">
+            <h3><a href="https://raygilbert.github.io/wren-aac/">Wren</a></h3>
+            <p>Wren is a free communication app for young children who cannot rely on speech alone, a kind of tool known as augmentative and alternative communication (AAC). A child taps a picture and Wren speaks the word aloud. It has no ads, no tracking, and no account, and it works offline once installed on a tablet or phone.</p>
+            <p class="project-links"><a href="https://raygilbert.github.io/wren-aac/">Open Wren</a><a href="/wren/support/">Support</a><a href="https://github.com/raygilbert/wren-aac">GitHub</a></p>
+          </article>
+          <article class="service">
+            <h3><a href="https://raygilbert.github.io/tiny-phl/">Tiny PHL</a></h3>
+            <p>Tiny PHL is a small working model of Philadelphia International Airport that runs in a web browser, in 3D or as a flat map. It shows aircraft from public flight-tracking feeds or simulated traffic, SEPTA Airport Line trains, and the current airport weather.</p>
+            <p class="credit">Inspired by <a href="https://tinysfo.com/">Tiny SFO</a> by Eliot Hertenstein. Tiny PHL is an independent version with its own code and drawings.</p>
+            <p class="project-links"><a href="https://raygilbert.github.io/tiny-phl/">Open Tiny PHL</a><a href="https://github.com/raygilbert/tiny-phl">GitHub</a></p>
+          </article>
+          <article class="service">
+            <h3><a href="https://raygilbert.github.io/kindle-horizon/">Kindle Horizon</a></h3>
+            <p>Kindle Horizon turns a Kindle e-reader into a desk display for nearby aircraft, satellites overhead, local trains, and the weather. It is a plugin for KOReader, an open-source reading app, and it needs a Kindle that has been unlocked to run it. Once set up, it runs on the Kindle alone.</p>
+            <p class="credit">Inspired by an e-paper desk display a hobbyist shared on Reddit. Kindle Horizon is an independent plugin, not a port of that project.</p>
+            <p class="project-links"><a href="https://raygilbert.github.io/kindle-horizon/">Project page</a><a href="https://github.com/raygilbert/kindle-horizon">GitHub</a></p>
+          </article>
+          <article class="service">
+            <h3><a href="https://raygilbert.github.io/cto-game/">It Worked in the Demo</a></h3>
+            <p>A short, funny browser game about one week as a CTO. Each day a new problem arrives by email and team chat, you make one decision, and on Friday the board tells you what your week cost. Outcomes follow written rules rather than chance, so the same choices always lead to the same result.</p>
+            <p class="project-links"><a href="https://raygilbert.github.io/cto-game/">Play it</a><a href="https://github.com/raygilbert/cto-game">GitHub</a></p>
+          </article>
+          <article class="service">
+            <h3><a href="https://github.com/raygilbert/MarkdownDesk">MarkdownDesk</a></h3>
+            <p>MarkdownDesk is an open-source editor for Markdown, a plain-text format for writing formatted documents. You write on a single rich-text page or switch to the raw text, then print or export to PDF or Word, and your files stay plain text that other tools can still read. It is built first for the Mac, with a Linux version, and is an early preview.</p>
+            <p class="project-links"><a href="https://github.com/raygilbert/MarkdownDesk/releases">Download</a><a href="https://github.com/raygilbert/MarkdownDesk">GitHub</a></p>
+          </article>
+          <article class="service">
+            <h3><a href="https://github.com/raygilbert/retro-emulator">Retro Emulator</a></h3>
+            <p>Retro Emulator lets you chat with Claude, Anthropic's AI assistant, through recreations of 18 classic computers and terminals from 1977 to 1988, from the Apple II and DEC VT100 to the Commodore 64. Each one has its own boot screen, screen width, and style of reply. It runs in a web browser, with a small helper program that keeps your own API key on your computer.</p>
+            <p class="project-links"><a href="https://github.com/raygilbert/retro-emulator">GitHub</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <span>© 2026 Newport-Thames, LLC</span>
     <nav aria-label="Footer">
+      <a href="#software">Software</a>
       <a href="mailto:hello@newportthames.com">Contact</a>
       <a href="/wren/privacy/">Wren Privacy</a>
       <a href="/wren/support/">Wren Support</a>
